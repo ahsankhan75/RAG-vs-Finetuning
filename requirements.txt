@@ -1,0 +1,11 @@
+transformers>=4.51.0
+torch
+datasets
+trl
+huggingface_hub
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+requests

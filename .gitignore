@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Large model weights (use Hugging Face Hub or Git LFS instead)
+f1-llama3-local/model.safetensors
+f1-llama3-local/*.bin
+
+# Optional: regenerate locally with vector_store_builder.py
+# faiss_index/
